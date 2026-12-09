@@ -1,6 +1,6 @@
 <?php
 /* --------------------------------------------------------------
-  GXLogConnector.inc.php 2019-06-07
+  GXLogConnector.inc.php 2026-12-09
   Gambio GmbH
   http://www.gambio.de
   Copyright (c) 2019 Gambio GmbH
@@ -24,5 +24,3 @@ class GXLogConnector implements GProtectorLogConnectorInterface
 		return false;
 	}
 }
-
-$this->log_connectors_array[] = new GXLogConnector();
