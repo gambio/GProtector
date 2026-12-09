@@ -1,6 +1,6 @@
 <?php
 /* --------------------------------------------------------------
-  FilterCache.php 2025-09-02
+  FilterCache.php 2026-12-09
   Gambio GmbH
   http://www.gambio.de
   Copyright (c) 2025 Gambio GmbH
@@ -176,8 +176,6 @@ class FilterCache
             return false;
         }
 
-        curl_close($connection);
-
         $this->remoteFilterModificationUnixTime = (int)$headers['filetime'];
 
         if ($this->getModificationDateUnixTime() === null
@@ -308,8 +306,6 @@ class FilterCache
             || curl_errno($connection)) {
             return false;
         }
-
-        curl_close($connection);
 
         $this->remoteFilterModificationUnixTime = (int)$headers['filetime'];
 

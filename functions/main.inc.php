@@ -1,6 +1,6 @@
 <?php
 /* --------------------------------------------------------------
-  main.inc.php 2026-04-02
+  main.inc.php 2026-12-09
   Gambio GmbH
   http://www.gambio.de
   Copyright (c) 2023 Gambio GmbH
@@ -78,12 +78,12 @@ function gprotector_filter_price($p_variable)
     if(substr($t_price, -1) == '%')
     {
         $t_number = substr($t_price, 0, -1);
-        $t_number = (double)$t_number;
+        $t_number = (float)$t_number;
         $t_price = $t_number . '%';
     }
     else
     {
-        $t_price = (string)(double)$t_price;
+        $t_price = (string)(float)$t_price;
     }
     
     return $t_price;

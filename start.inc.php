@@ -1,6 +1,6 @@
 <?php
 /* --------------------------------------------------------------
-  start.inc.php 2021-03-17
+  start.inc.php 2026-12-09
   Gambio GmbH
   http://www.gambio.de
   Copyright (c) 2021 Gambio GmbH
@@ -13,7 +13,7 @@ use GProtector\FilterReader;
 use GProtector\GProtector;
 
 error_reporting(
-    E_ALL & ~E_NOTICE & ~E_DEPRECATED & ~E_STRICT & ~E_CORE_ERROR & ~E_CORE_WARNING
+    E_ALL & ~E_NOTICE & ~E_DEPRECATED & ~E_CORE_ERROR & ~E_CORE_WARNING
 );
 
 if (!class_exists('\Composer\Autoload\ClassLoader', false)) {

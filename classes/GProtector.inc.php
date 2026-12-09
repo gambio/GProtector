@@ -1,6 +1,6 @@
 <?php
 /* --------------------------------------------------------------
-  GProtector.inc.php 2022-12-12
+  GProtector.inc.php 2026-12-09
   Gambio GmbH
   http://www.gambio.de
   Copyright (c) 2022 Gambio GmbH
@@ -568,8 +568,8 @@ class GProtector
                            'GAMBIO_PROTECTOR_GZIP_LOG'
                        ) === false) {
                     $maxFilesize = 1 * 1024 * 1024; // standard: 1 megabyte
-                    if (defined('GAMBIO_PROTECTOR_LOG_MAX_FILESIZE') && (double)GAMBIO_PROTECTOR_LOG_MAX_FILESIZE > 0) {
-                        $maxFilesize = (double)GAMBIO_PROTECTOR_LOG_MAX_FILESIZE * 1024 * 1024;
+                    if (defined('GAMBIO_PROTECTOR_LOG_MAX_FILESIZE') && (float)GAMBIO_PROTECTOR_LOG_MAX_FILESIZE > 0) {
+                        $maxFilesize = (float)GAMBIO_PROTECTOR_LOG_MAX_FILESIZE * 1024 * 1024;
                     }
                     
                     // compress logfile if larger than GAMBIO_PROTECTOR_LOG_MAX_FILESIZE megabyte
